@@ -1,0 +1,11 @@
+#!/bin/sh
+# Set up Plan 9 environment variables
+export PLAN9=/usr/local/plan9
+export PATH=$PATH:$PLAN9/bin
+
+# Set a crisp font that Acme excels with (like a clean fixed font)
+# You can adjust this to your preferred system font later
+font=$PLAN9/font/lucsans/euro.8.font
+
+# Launch acme in the background, passing the font configuration
+exec acme -f $font "$@"
